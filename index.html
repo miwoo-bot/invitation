@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#8FA882">
+  <title>홍길동 ♥ 성춘향 결혼합니다</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Noto+Serif+KR:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- SVG Symbol Definitions -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none;" aria-hidden="true">
+    <symbol id="icon-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.72A2 2 0 012 1h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/>
+    </symbol>
+    <symbol id="icon-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+    </symbol>
+    <symbol id="icon-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/>
+    </symbol>
+    <symbol id="icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/>
+    </symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+      <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+    </symbol>
+    <symbol id="icon-chevron-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="6 9 12 15 18 9"/>
+    </symbol>
+    <symbol id="icon-chevron-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+      <polyline points="15 18 9 12 15 6"/>
+    </symbol>
+    <symbol id="icon-chevron-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+      <polyline points="9 18 15 12 9 6"/>
+    </symbol>
+    <symbol id="icon-camera" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M23 19a2 2 0 01-2 2H3a2 2 0 01-2-2V8a2 2 0 012-2h4l2-3h6l2 3h4a2 2 0 012 2z"/><circle cx="12" cy="13" r="4"/>
+    </symbol>
+    <symbol id="icon-subway" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/><line x1="12" y1="12" x2="12" y2="16"/><line x1="10" y1="14" x2="14" y2="14"/>
+    </symbol>
+    <symbol id="icon-bus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M1 3h15v13H1z"/><path d="M16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/>
+    </symbol>
+    <symbol id="icon-parking" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="12" r="9"/><path d="M10 8h3a2.5 2.5 0 010 5h-3V8z"/><line x1="10" y1="13" x2="10" y2="16"/>
+    </symbol>
+  </svg>
+
+  <!-- ① HERO -->
+  <section class="hero">
+    <!-- Botanical top-left -->
+    <div class="hero__deco hero__deco--tl" aria-hidden="true">
+      <svg viewBox="0 0 160 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <g stroke="#8FA882" stroke-linecap="round" stroke-linejoin="round">
+          <!-- Main diagonal stem -->
+          <path stroke-width="1.5" d="M 20 165 C 50 120 90 75 140 20"/>
+          <!-- Branch 1 left -->
+          <path stroke-width="1.2" d="M 55 120 C 35 108 18 108 8 95"/>
+          <!-- Leaf 1 -->
+          <path stroke-width="1" fill="#EEF3EC" d="M 8 95 C -2 82 -4 68 8 64 C 18 72 18 86 8 95 Z"/>
+          <!-- Branch 2 right -->
+          <path stroke-width="1.2" d="M 95 75 C 115 60 130 52 142 40"/>
+          <!-- Leaf 2 -->
+          <path stroke-width="1" fill="#EEF3EC" d="M 142 40 C 152 30 156 18 146 14 C 136 20 134 34 142 40 Z"/>
+          <!-- Leaf 3 on stem -->
+          <path stroke-width="1" fill="#EEF3EC" d="M 78 93 C 65 80 66 64 78 60 C 86 68 84 84 78 93 Z"/>
+          <path stroke-width="1" fill="#EEF3EC" d="M 78 93 C 92 80 94 64 82 60 C 74 68 74 84 78 93 Z"/>
+          <!-- Small leaf near top -->
+          <path stroke-width="1" fill="#EEF3EC" d="M 120 45 C 110 34 113 22 123 20 C 129 28 126 39 120 45 Z"/>
+          <!-- Berries -->
+          <circle cx="6" cy="63" r="2.5" fill="#C5D5BC" stroke-width="0.8"/>
+          <circle cx="146" cy="13" r="2.5" fill="#C5D5BC" stroke-width="0.8"/>
+          <circle cx="150" cy="20" r="1.8" fill="#C5D5BC" stroke-width="0.8"/>
+        </g>
+      </svg>
+    </div>
+
+    <!-- Botanical bottom-right -->
+    <div class="hero__deco hero__deco--br" aria-hidden="true">
+      <svg viewBox="0 0 160 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <g stroke="#8FA882" stroke-linecap="round" stroke-linejoin="round">
+          <!-- Main diagonal stem (mirror) -->
+          <path stroke-width="1.5" d="M 140 15 C 110 60 70 105 20 160"/>
+          <!-- Branch 1 right -->
+          <path stroke-width="1.2" d="M 105 60 C 125 72 142 72 152 85"/>
+          <!-- Leaf 1 -->
+          <path stroke-width="1" fill="#EEF3EC" d="M 152 85 C 162 98 164 112 152 116 C 142 108 142 94 152 85 Z"/>
+          <!-- Branch 2 left -->
+          <path stroke-width="1.2" d="M 65 105 C 45 120 30 128 18 140"/>
+          <!-- Leaf 2 -->
+          <path stroke-width="1" fill="#EEF3EC" d="M 18 140 C 8 150 4 162 14 166 C 24 160 26 146 18 140 Z"/>
+          <!-- Leaf 3 on stem -->
+          <path stroke-width="1" fill="#EEF3EC" d="M 82 87 C 95 100 94 116 82 120 C 74 112 76 96 82 87 Z"/>
+          <path stroke-width="1" fill="#EEF3EC" d="M 82 87 C 68 100 66 116 78 120 C 86 112 86 96 82 87 Z"/>
+          <!-- Small leaf -->
+          <path stroke-width="1" fill="#EEF3EC" d="M 40 135 C 50 146 47 158 37 160 C 31 152 34 141 40 135 Z"/>
+          <!-- Berries -->
+          <circle cx="154" cy="117" r="2.5" fill="#C5D5BC" stroke-width="0.8"/>
+          <circle cx="14" cy="167" r="2.5" fill="#C5D5BC" stroke-width="0.8"/>
+          <circle cx="10" cy="160" r="1.8" fill="#C5D5BC" stroke-width="0.8"/>
+        </g>
+      </svg>
+    </div>
+
+    <div class="hero__inner">
+      <p class="hero__date-en">Saturday, May 23, 2026</p>
+      <div class="hero__rule"></div>
+      <div class="hero__names">
+        <span class="hero__name">홍 길 동</span>
+        <span class="hero__heart">♥</span>
+        <span class="hero__name">성 춘 향</span>
+      </div>
+      <div class="hero__rule"></div>
+      <p class="hero__date-ko">2026년 5월 23일 토요일 오후 2시</p>
+      <p class="hero__venue">서울 웨딩홀 그랜드볼룸</p>
+    </div>
+
+    <button class="hero__scroll hero__scroll--hidden" aria-label="아래로 스크롤">
+      <span class="hero__scroll-text">scroll</span>
+      <svg width="14" height="22" viewBox="0 0 14 22" fill="none">
+        <path d="M7 0v18M1 12l6 8 6-8" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </button>
+  </section>
+
+  <!-- ② 초대 메시지 -->
+  <section class="section invite">
+    <div class="fade-up">
+      <div class="section__deco" aria-hidden="true">
+        <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+          <path d="M18 4 C18 4 26 11 26 18 C26 25 18 32 18 32 C18 32 10 25 10 18 C10 11 18 4 18 4Z" stroke="#8FA882" stroke-width="1" fill="none"/>
+          <path d="M4 18 C4 18 11 10 18 10 C25 10 32 18 32 18 C32 18 25 26 18 26 C11 26 4 18 4 18Z" stroke="#8FA882" stroke-width="1" fill="none"/>
+        </svg>
+      </div>
+      <p class="invite__lead">저희 두 사람이<br>새로운 시작을 함께합니다.</p>
+      <div class="divider"><span>✦</span></div>
+      <p class="invite__parents">
+        아버지 <strong>홍판서</strong> · 어머니 <strong>춘향모</strong>의 장남 <strong>길동</strong><br>
+        아버지 <strong>성이방</strong> · 어머니 <strong>방자모</strong>의 장녀 <strong>춘향</strong>
+      </p>
+      <p class="invite__body">
+        이 두 사람이 서로 사랑하고 신뢰하며<br>
+        평생을 함께하고자 합니다.<br>
+        바쁘신 중에도 자리를 빛내 주시면<br>
+        더없는 기쁨이 되겠습니다.
+      </p>
+    </div>
+  </section>
+
+  <!-- ③ 혼주 -->
+  <section class="section family">
+    <div class="fade-up">
+      <h2 class="section__title">혼주</h2>
+      <div class="family__grid">
+        <!-- 신랑측 -->
+        <div class="family__side">
+          <p class="family__label">신랑측</p>
+          <div class="family__person">
+            <span class="family__role">부</span>
+            <span class="family__name">홍판서</span>
+            <a href="tel:010-0000-0001" class="family__call" aria-label="홍판서에게 전화">
+              <svg width="14" height="14"><use href="#icon-phone"/></svg>
+            </a>
+          </div>
+          <div class="family__person">
+            <span class="family__role">모</span>
+            <span class="family__name">춘향모</span>
+            <a href="tel:010-0000-0002" class="family__call" aria-label="춘향모에게 전화">
+              <svg width="14" height="14"><use href="#icon-phone"/></svg>
+            </a>
+          </div>
+          <div class="family__person family__person--highlight">
+            <span class="family__role">신랑</span>
+            <span class="family__name">홍길동</span>
+            <a href="tel:010-0000-0003" class="family__call" aria-label="신랑에게 전화">
+              <svg width="14" height="14"><use href="#icon-phone"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="family__divider"></div>
+
+        <!-- 신부측 -->
+        <div class="family__side">
+          <p class="family__label">신부측</p>
+          <div class="family__person">
+            <span class="family__role">부</span>
+            <span class="family__name">성이방</span>
+            <a href="tel:010-0000-0004" class="family__call" aria-label="성이방에게 전화">
+              <svg width="14" height="14"><use href="#icon-phone"/></svg>
+            </a>
+          </div>
+          <div class="family__person">
+            <span class="family__role">모</span>
+            <span class="family__name">방자모</span>
+            <a href="tel:010-0000-0005" class="family__call" aria-label="방자모에게 전화">
+              <svg width="14" height="14"><use href="#icon-phone"/></svg>
+            </a>
+          </div>
+          <div class="family__person family__person--highlight">
+            <span class="family__role">신부</span>
+            <span class="family__name">성춘향</span>
+            <a href="tel:010-0000-0006" class="family__call" aria-label="신부에게 전화">
+              <svg width="14" height="14"><use href="#icon-phone"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ④ 예식 안내 -->
+  <section class="section venue">
+    <div class="fade-up">
+      <h2 class="section__title">예식 안내</h2>
+      <div class="venue__calendar">
+        <p class="venue__cal-month">May 2026</p>
+        <p class="venue__cal-day">23</p>
+        <p class="venue__cal-week">Saturday</p>
+      </div>
+      <div class="venue__info">
+        <div class="venue__row">
+          <svg class="venue__icon" width="18" height="18"><use href="#icon-clock"/></svg>
+          <div>
+            <p class="venue__label">일시</p>
+            <p class="venue__value">2026년 5월 23일 토요일 오후 2시</p>
+          </div>
+        </div>
+        <div class="venue__row">
+          <svg class="venue__icon" width="18" height="18"><use href="#icon-pin"/></svg>
+          <div>
+            <p class="venue__label">장소</p>
+            <p class="venue__value">서울 웨딩홀 그랜드볼룸</p>
+            <p class="venue__sub">서울시 강남구 테헤란로 123</p>
+          </div>
+        </div>
+        <div class="venue__row">
+          <svg class="venue__icon" width="18" height="18"><use href="#icon-phone"/></svg>
+          <div>
+            <p class="venue__label">문의</p>
+            <a href="tel:02-000-0000" class="venue__tel">02-000-0000</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑤ 갤러리 -->
+  <section class="section gallery">
+    <div class="fade-up">
+      <h2 class="section__title">갤러리</h2>
+      <div class="gallery__grid">
+        <div class="gallery__item" data-index="0" role="button" tabindex="0" aria-label="사진 1 크게 보기">
+          <div class="gallery__img gallery__img--1">
+            <svg class="gallery__cam" width="26" height="26"><use href="#icon-camera"/></svg>
+          </div>
+        </div>
+        <div class="gallery__item" data-index="1" role="button" tabindex="0" aria-label="사진 2 크게 보기">
+          <div class="gallery__img gallery__img--2">
+            <svg class="gallery__cam" width="26" height="26"><use href="#icon-camera"/></svg>
+          </div>
+        </div>
+        <div class="gallery__item" data-index="2" role="button" tabindex="0" aria-label="사진 3 크게 보기">
+          <div class="gallery__img gallery__img--3">
+            <svg class="gallery__cam" width="26" height="26"><use href="#icon-camera"/></svg>
+          </div>
+        </div>
+        <div class="gallery__item" data-index="3" role="button" tabindex="0" aria-label="사진 4 크게 보기">
+          <div class="gallery__img gallery__img--4">
+            <svg class="gallery__cam" width="26" height="26"><use href="#icon-camera"/></svg>
+          </div>
+        </div>
+        <div class="gallery__item" data-index="4" role="button" tabindex="0" aria-label="사진 5 크게 보기">
+          <div class="gallery__img gallery__img--5">
+            <svg class="gallery__cam" width="26" height="26"><use href="#icon-camera"/></svg>
+          </div>
+        </div>
+        <div class="gallery__item" data-index="5" role="button" tabindex="0" aria-label="사진 6 크게 보기">
+          <div class="gallery__img gallery__img--6">
+            <svg class="gallery__cam" width="26" height="26"><use href="#icon-camera"/></svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑥ 오시는 길 -->
+  <section class="section location">
+    <div class="fade-up">
+      <h2 class="section__title">오시는 길</h2>
+      <!-- 지도 영역 (카카오맵 iframe 삽입 위치) -->
+      <div class="location__map">
+        <div class="location__map-grid" aria-hidden="true"></div>
+        <div class="location__map-pin" aria-hidden="true">
+          <svg width="32" height="40" viewBox="0 0 32 40" fill="none">
+            <path d="M16 0C7.163 0 0 7.163 0 16c0 10 16 24 16 24s16-14 16-24C32 7.163 24.837 0 16 0z" fill="#8FA882"/>
+            <circle cx="16" cy="16" r="6" fill="white"/>
+          </svg>
+        </div>
+        <p class="location__map-label">서울 웨딩홀 그랜드볼룸</p>
+      </div>
+
+      <div class="location__address-row">
+        <p class="location__address">서울시 강남구 테헤란로 123</p>
+        <button class="location__copy-btn" data-copy="서울시 강남구 테헤란로 123" aria-label="주소 복사">
+          <svg width="13" height="13"><use href="#icon-copy"/></svg>
+          복사
+        </button>
+      </div>
+
+      <div class="location__transport">
+        <div class="location__transport-item">
+          <div class="location__transport-icon">
+            <svg width="18" height="18"><use href="#icon-subway"/></svg>
+          </div>
+          <div>
+            <p class="location__transport-label">지하철</p>
+            <p class="location__transport-desc">2호선 강남역 5번 출구 도보 5분</p>
+          </div>
+        </div>
+        <div class="location__transport-item">
+          <div class="location__transport-icon">
+            <svg width="18" height="18"><use href="#icon-bus"/></svg>
+          </div>
+          <div>
+            <p class="location__transport-label">버스</p>
+            <p class="location__transport-desc">강남역 정류장 하차</p>
+          </div>
+        </div>
+        <div class="location__transport-item">
+          <div class="location__transport-icon">
+            <svg width="18" height="18"><use href="#icon-parking"/></svg>
+          </div>
+          <div>
+            <p class="location__transport-label">주차</p>
+            <p class="location__transport-desc">건물 지하 2층 주차 가능 (2시간 무료)</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="location__btn-group">
+        <a href="https://map.kakao.com" target="_blank" rel="noopener noreferrer" class="location__map-btn location__map-btn--kakao">
+          카카오맵
+        </a>
+        <a href="https://map.naver.com" target="_blank" rel="noopener noreferrer" class="location__map-btn location__map-btn--naver">
+          네이버지도
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑦ 마음 전하기 -->
+  <section class="section gift">
+    <div class="fade-up">
+      <h2 class="section__title">마음 전하기</h2>
+      <p class="gift__desc">
+        축하의 마음을 전해주시면<br>감사히 받겠습니다.
+      </p>
+
+      <div class="gift__accordion">
+        <!-- 신랑측 -->
+        <button class="gift__toggle" data-target="gift-groom" aria-expanded="false">
+          <span>신랑측 계좌</span>
+          <svg class="gift__toggle-arrow" width="18" height="18"><use href="#icon-chevron-down"/></svg>
+        </button>
+        <div class="gift__panel" id="gift-groom" role="region">
+          <div class="gift__account">
+            <div class="gift__account-info">
+              <p class="gift__bank">카카오뱅크</p>
+              <p class="gift__number">3333-00-0000000</p>
+              <p class="gift__holder">홍길동 (신랑)</p>
+            </div>
+            <button class="gift__copy" data-copy="3333-00-0000000" aria-label="계좌번호 복사">복사</button>
+          </div>
+          <div class="gift__account">
+            <div class="gift__account-info">
+              <p class="gift__bank">국민은행</p>
+              <p class="gift__number">000-000-0000</p>
+              <p class="gift__holder">홍판서 (신랑 부)</p>
+            </div>
+            <button class="gift__copy" data-copy="000-000-0000" aria-label="계좌번호 복사">복사</button>
+          </div>
+        </div>
+
+        <!-- 신부측 -->
+        <button class="gift__toggle" data-target="gift-bride" aria-expanded="false">
+          <span>신부측 계좌</span>
+          <svg class="gift__toggle-arrow" width="18" height="18"><use href="#icon-chevron-down"/></svg>
+        </button>
+        <div class="gift__panel" id="gift-bride" role="region">
+          <div class="gift__account">
+            <div class="gift__account-info">
+              <p class="gift__bank">신한은행</p>
+              <p class="gift__number">110-000-000000</p>
+              <p class="gift__holder">성춘향 (신부)</p>
+            </div>
+            <button class="gift__copy" data-copy="110-000-000000" aria-label="계좌번호 복사">복사</button>
+          </div>
+          <div class="gift__account">
+            <div class="gift__account-info">
+              <p class="gift__bank">농협은행</p>
+              <p class="gift__number">000-0000-0000</p>
+              <p class="gift__holder">성이방 (신부 부)</p>
+            </div>
+            <button class="gift__copy" data-copy="000-0000-0000" aria-label="계좌번호 복사">복사</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑧ 푸터 -->
+  <footer class="footer">
+    <div class="footer__deco" aria-hidden="true">
+      <svg viewBox="0 0 80 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <g stroke="rgba(255,255,255,0.5)" stroke-linecap="round" stroke-linejoin="round">
+          <path stroke-width="1" d="M 40 44 C 40 44 20 32 20 20 C 20 8 40 2 40 2 C 40 2 60 8 60 20 C 60 32 40 44 40 44 Z"/>
+          <path stroke-width="0.8" fill="rgba(255,255,255,0.08)" d="M 5 24 C 5 24 18 12 40 12 C 62 12 75 24 75 24 C 75 24 62 36 40 36 C 18 36 5 24 5 24 Z"/>
+        </g>
+      </svg>
+    </div>
+    <p class="footer__names">홍길동 · 성춘향</p>
+    <p class="footer__date">2026. 05. 23</p>
+    <p class="footer__msg">함께해 주셔서 감사합니다</p>
+  </footer>
+
+  <!-- 라이트박스 -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="사진 크게 보기" hidden>
+    <button class="lightbox__close" aria-label="닫기">
+      <svg width="24" height="24"><use href="#icon-close"/></svg>
+    </button>
+    <div class="lightbox__stage">
+      <button class="lightbox__nav lightbox__nav--prev" aria-label="이전 사진">
+        <svg width="22" height="22"><use href="#icon-chevron-left"/></svg>
+      </button>
+      <div class="lightbox__img-wrap">
+        <div class="lightbox__img" id="lightbox-img"></div>
+      </div>
+      <button class="lightbox__nav lightbox__nav--next" aria-label="다음 사진">
+        <svg width="22" height="22"><use href="#icon-chevron-right"/></svg>
+      </button>
+    </div>
+    <p class="lightbox__counter" id="lightbox-counter">1 / 6</p>
+  </div>
+
+  <!-- 토스트 알림 -->
+  <div class="toast" id="toast" role="alert" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
